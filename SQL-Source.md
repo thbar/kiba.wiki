@@ -1,0 +1,1 @@
+Kiba Pro `SQL` source provides an efficient way to read large volumes of rows.
