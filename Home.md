@@ -1,0 +1,3 @@
+Kiba is a lightweight ETL framework, making it easy to write reliable, concise, well-tested & maintainable data-processing code in Ruby.
+
+Read for more info:
