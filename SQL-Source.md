@@ -5,6 +5,8 @@ __Currently tested against__: PostgreSQL 9.2-9.6.
 Here is a typical use:
 
 ```ruby
+require 'kiba-pro/sources/sql'
+
 source Kiba::Pro::Sources::SQL,
   database: ENV.fetch('DATABASE_URL'),
   query: "SELECT * FROM items"
