@@ -4,3 +4,4 @@ Read for more info:
 
 * [[How do you define ETL jobs with Kiba?]]
 * [[How do you run your ETL jobs?]]
+* [[Implementing ETL sources]]
