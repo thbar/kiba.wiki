@@ -1,6 +1,6 @@
 Kiba Pro `SQL` source provides an efficient way to read large volumes of rows.
 
-__Tested against__: PostgreSQL 9.2-9.6.
+__Currently tested against__: PostgreSQL 9.2-9.6.
 
 Here is a typical use:
 
