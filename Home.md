@@ -3,3 +3,4 @@ Kiba is a lightweight ETL framework, making it easy to write reliable, concise, 
 Read for more info:
 
 * [[How do you define ETL jobs with Kiba?]]
+* [[How do you run your ETL jobs?]]
