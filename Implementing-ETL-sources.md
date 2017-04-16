@@ -14,15 +14,18 @@ Here is a simple CSV source:
 require 'csv'
 
 class MyCsvSource
+  attr_reader :input_file
+
   def initialize(input_file)
-    @csv = CSV.open(input_file, headers: true, header_converters: :symbol)
+    @input_file = input_file
   end
 
   def each
-    @csv.each do |row|
+    csv = CSV.open(input_file, headers: true, header_converters: :symbol)
+    csv.each do |row|
       yield(row.to_hash)
     end
-    @csv.close
+    csv.close
   end
 end
 ```
