@@ -25,4 +25,8 @@ job = Kiba.parse do
   source Kiba::Pro::Sources::SQL,
     database: db,
     query: "SELECT * FROM items"  
+  # SNIP
+end
+
+Kiba.run(job)
 ```
