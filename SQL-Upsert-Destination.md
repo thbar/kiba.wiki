@@ -7,7 +7,7 @@ __Currently tested against__:  PostgreSQL 9.5-9.6 (using `ON CONFLICT UPDATE`). 
 Here we will insert products if their SKU isn't present yet and will update them otherwise:
 
 ```ruby
-require 'kiba-pro/destinations/sql_upsert
+require 'kiba-pro/destinations/sql_upsert'
 
 source Kiba::Pro::Destination::SQLUpsert,
   # NOTE: you can also pass a live Sequel connection instead of the database url
