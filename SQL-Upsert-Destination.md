@@ -2,7 +2,9 @@ Kiba Pro `SQLUpsert` destination provides a way to easily "insert or update" row
 
 __Currently tested against__:  PostgreSQL 9.5-9.6 (using `ON CONFLICT UPDATE`). MySQL support coming soon.
 
-Typical use that will insert products if their SKU isn't present yet and will update them otherwise:
+## Typical use
+
+Here we will insert products if their SKU isn't present yet and will update them otherwise:
 
 ```ruby
 require 'kiba-pro/destinations/sql_upsert
