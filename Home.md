@@ -26,3 +26,5 @@ Kiba Pro provides commercially supported extensions to Kiba:
 * [Changelog](https://github.com/thbar/kiba/blob/master/Pro-Changes.md)
 
 Subscribing to Kiba Pro also helps me developing Kiba and Kiba Common!
+
+[Get in touch](mailto:thibaut.barrere+kiba@gmail.com) for more info on the pricing & licensing.
