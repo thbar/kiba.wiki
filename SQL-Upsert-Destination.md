@@ -16,6 +16,8 @@ source Kiba::Pro::Destination::SQLUpsert,
   unique_key: :sku
 ```
 
+## Update data vs Insert data
+
 To provide different data in the case the record is updated (vs inserted), use the `update_row_pre_processor` parameter:
 
 ```ruby
