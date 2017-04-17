@@ -18,7 +18,7 @@ Kiba is a lightweight ETL framework, making it easy to write reliable, concise, 
 
 ## Kiba Pro
 
-Kiba Pro is the commercial extension to Kiba, bringing commercially supported extra features:
+Kiba Pro provides commercially supported extensions to Kiba:
 
 * [[SQL Source]]
 * [[SQL Upsert Destination]]
