@@ -10,11 +10,14 @@ require 'csv'
 
 # simple destination assuming all rows have the same fields
 class MyCsvDestination
+  attr_reader :output_file
+
   def initialize(output_file)
-    @csv = CSV.open(output_file, 'w')
+    @output_file = output_file
   end
 
   def write(row)
+    @csv ||= CSV.open(output_file, 'w')
     unless @headers_written
       @headers_written = true
       @csv << row.keys
