@@ -23,5 +23,6 @@ Kiba Pro provides commercially supported extensions to Kiba:
 * [[SQL Source]]
 * [[SQL Upsert Destination]]
 * [[SQL Bulk Insert Destination]]
+* [Changelog](https://github.com/thbar/kiba/blob/master/Pro-Changes.md)
 
 Subscribing to Kiba Pro also helps me developing Kiba and Kiba Common!
