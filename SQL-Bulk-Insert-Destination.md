@@ -36,7 +36,7 @@ Where `xxx` can be:
 
 ### before_flush and after_initialize
 
-These callbacks are mostly useful when you write to 2 destinations at once, with a foreign key constraints requiring that the first destination is always flushed before the second:
+These callbacks are mostly useful when you write to 2 destinations at once, with foreign key constraints requiring that the first destination is always flushed before the second:
 
 ```ruby
 first_destination = nil
