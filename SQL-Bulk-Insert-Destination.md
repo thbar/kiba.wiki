@@ -2,7 +2,7 @@ Kiba Pro `SQLBulkInsert` destination provides an efficient & flexible way to ins
 
 __Currently tested against__: PostgreSQL 9.2-9.6. Should work with MySQL (official support coming soon).
 
-__Important note__: all the rows must be `Hash` instances will exactly the same keys. An error will be raised otherwise.
+__Important note__: all the rows must be `Hash` instances with exactly the same keys. An error will be raised otherwise.
 
 ## Typical use
 
