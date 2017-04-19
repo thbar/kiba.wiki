@@ -9,7 +9,7 @@ Here we will insert products if their SKU isn't present yet and will update them
 ```ruby
 require 'kiba-pro/destinations/sql_upsert'
 
-source Kiba::Pro::Destination::SQLUpsert,
+destination Kiba::Pro::Destination::SQLUpsert,
   # NOTE: you can also pass a live Sequel connection instead of the database url
   database: ENV.fetch('DATABASE_URL'),
   table: :products,
@@ -23,6 +23,6 @@ To provide different data in the case the record is updated (vs inserted), use t
 ```ruby
 require 'active_support/core_ext/hash/except'
 
-source Kiba::Pro::Destination::SQLUpsert,
+destination Kiba::Pro::Destination::SQLUpsert,
   update_row_pre_processor: -> (row) { row.except(:created_at) }
 ```
