@@ -1,4 +1,4 @@
-To your your Kiba job, you can use the provided command-line:
+To use your Kiba job, you can use the provided command-line:
 
 ```
 bundle exec kiba my-data-processing-script.etl
@@ -10,7 +10,7 @@ This command essentially starts a two-step process:
 
 ```ruby
 script_content = IO.read(filename)
-# pass the filename to get for line numbers on errors
+# pass the filename to get line numbers on errors
 job_definition = Kiba.parse(script_content, filename)
 Kiba.run(job_definition)
 ```
