@@ -1,4 +1,4 @@
-Kiba provides you with a DSL to define ETL jobs:
+Kiba provides you a DSL to define ETL jobs:
 
 ```ruby
 # declare a ruby method here, for quick reusable logic
