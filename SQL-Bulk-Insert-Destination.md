@@ -7,7 +7,7 @@ __Important note__: all the rows must be `Hash` instances with exactly the same 
 ## Typical use
 
 ```ruby
-require 'kiba-pro/destinations/sql_bulk_insert`
+require 'kiba-pro/destinations/sql_bulk_insert'
 
 destination Kiba::Pro::Destinations::SQLBulkInsert,
   # NOTE: a live Sequel connection can also be passed here instead
