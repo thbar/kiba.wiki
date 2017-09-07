@@ -1,4 +1,4 @@
-Row transforms can implemented in two ways: as blocks, or as classes.
+Row transforms can be implemented in two ways: as blocks, or as classes.
 
 ### Row transform as a block
 
