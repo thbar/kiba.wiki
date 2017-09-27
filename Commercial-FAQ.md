@@ -1,0 +1,54 @@
+### What is Kiba Pro?
+
+Kiba Pro is an extension to Kiba which adds more functionality and provide additional support options for customers.
+
+### Is there a trial version?
+
+There's no free trial but we do offer a 14 day period with full refund if it does not work for you.
+
+### What is the license?
+
+Coming Soon.
+
+### How does Kiba Pro licensing work?
+
+Every organization running Kiba Pro on its own servers must have a license.
+
+The price is based on the number of "Developers" working on the projects leveraging Kiba Pro.
+
+There's no limit to the number of servers or environments used by that organization (production, staging, development).
+
+### How is "Developer" defined?
+
+"Developer" is defined here as "any person who will be working with the Kiba Pro API, components and/or source code of the Software in any capacity including, but not limited to, developers, data engineers, designers, testers and others who make use of the Software either in the planning, development, production, maintenance or any other phases".
+
+### How do I buy Kiba Pro?
+
+Coming Soon.
+
+### Can I distribute Kiba Pro to my customers?
+
+This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
+
+The "Standard License" is only appropriate for SaaS usage as it does not allow distribution. Kiba Pro and Enterprise has an "Appliance License" option which does allow you to distribute them. The Appliance license is €9,500/yr (ex EU VAT) for Kiba Proe.
+
+It allows you to distribute the Kiba Pro gem as part of your application and each of your customers to run Kiba Pro. Email thibaut.barrere+kiba@gmail.com to purchase.
+
+### Can you transfer a license?
+
+Licenses are **not** transferrable to another company. We will transfer the license from a user-specific email to a group email address (e.g. john_smith@example.com -> tech@example.com) but only for **the same domain**. It is strongly recommended that you buy the license using a group email address so the license is not attached to any one employee's email address.
+
+### What does the license require me to do?
+
+Your purchase gets you unique access credentials for downloading the Kiba Pro gem. The license agreement requires you to keep these access credentials private. If we find your access credentials are ever publicized:
+
+1. We'll send you a warning email with details. You need to remove the content and send a new email address so we can generate new credentials for you. The old credentials will stop working immediately so you'll need to update your apps.
+2. If your credentials are publicized a second time, we reserve the right to permanently remove access (but won't unless it's really egregious).
+
+### Can I get a refund?
+
+Yes, up to two weeks after purchase. Let us know the reason and maybe we can help but either way it's not a problem. Email thibaut.barrere+kiba@gmail.com.
+
+### Can I request a change to the license terms?
+
+Kiba Pro is sold as is, no change to terms.
