@@ -52,3 +52,5 @@ Yes, up to two weeks after purchase. Let us know the reason and maybe we can hel
 ### Can I request a change to the license terms?
 
 Kiba Pro is sold as is, no change to terms.
+
+__Thanks to [Sidekiq](https://github.com/mperham/sidekiq/wiki/Commercial-FAQ) for inspiration__.
