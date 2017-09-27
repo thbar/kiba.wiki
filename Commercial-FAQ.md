@@ -53,4 +53,4 @@ Yes, up to two weeks after purchase. Let us know the reason and maybe we can hel
 
 Kiba Pro is sold as is, no change to terms.
 
-__Thanks to [Sidekiq](https://github.com/mperham/sidekiq/wiki/Commercial-FAQ) for inspiration__.
+_Thanks to [Sidekiq](https://github.com/mperham/sidekiq/wiki/Commercial-FAQ) for inspiration_.
