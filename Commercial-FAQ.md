@@ -8,7 +8,7 @@ There's no free trial but we do offer a 14 day period with full refund if it doe
 
 ### What is the license?
 
-Coming Soon.
+Link Coming Soon.
 
 ### How does Kiba Pro licensing work?
 
@@ -17,6 +17,10 @@ Every organization running Kiba Pro on its own servers must have a "Developer Li
 The price is based on the number of "Developers" working on the projects leveraging Kiba Pro.
 
 There's no limit to the number of servers or environments used by that organization (production, staging, development).
+
+### I am working on a app as a contract job for my client. Which license is required?
+
+As a contractor you are covered by your customer’s license, and are allowed to work with our software on their behalf. Your customer needs to own the License as the project will be served from their premises, however you can purchase it by entering your customer´s name in the Licensee filed when you are in our checkout.
 
 ### How is "Developer" defined?
 
