@@ -18,6 +18,8 @@ The price is based on the number of "Developers" working on the projects leverag
 
 There's no limit to the number of servers or environments used by that organization (production, staging, development).
 
+The "Developer License" grants the rights to use Kiba Pro in an unlimited number of applications and SaaS projects and for Licensee chosen number of developers to work on the source code. 
+
 ### I am working on a app as a contract job for my client. Which license is required?
 
 As a contractor you are covered by your customer’s license, and are allowed to work with our software on their behalf. Your customer needs to own the License as the project will be served from their premises, however you can purchase it by entering your customer´s name in the Licensee filed when you are in our checkout.
