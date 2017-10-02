@@ -12,7 +12,7 @@ Coming Soon.
 
 ### How does Kiba Pro licensing work?
 
-Every organization running Kiba Pro on its own servers must have a license.
+Every organization running Kiba Pro on its own servers must have a "Developer License".
 
 The price is based on the number of "Developers" working on the projects leveraging Kiba Pro.
 
@@ -30,7 +30,7 @@ Coming Soon.
 
 This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
 
-The "Standard License" is only appropriate for SaaS usage as it does not allow distribution. Kiba Pro has an "Appliance License" option which does allow you to distribute them. The Appliance license is €9,500/yr (ex EU VAT) for Kiba Pro.
+The "Developer License" is only appropriate for SaaS usage as it does not allow distribution. Kiba Pro has an "Appliance License" option which does allow you to distribute them. The Appliance license is €9,500/yr (ex EU VAT) for Kiba Pro.
 
 It allows you to distribute the Kiba Pro gem as part of your application and each of your customers to run Kiba Pro. Email thibaut.barrere+kiba@gmail.com to purchase.
 
