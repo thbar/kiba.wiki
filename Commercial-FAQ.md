@@ -34,9 +34,11 @@ Coming Soon.
 
 This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
 
-The "Developer License" is only appropriate for SaaS usage as it does not allow distribution. Kiba Pro has an "Appliance License" option which does allow you to distribute them. The Appliance license is €9,500/yr (ex EU VAT) for Kiba Pro.
+The "Developer License" is only appropriate for SaaS usage as it does not allow distribution.
 
-It allows you to distribute the Kiba Pro gem as part of your application and each of your customers to run Kiba Pro. Email thibaut.barrere+kiba@gmail.com to purchase.
+Kiba Pro has an "OEM License" option which does allow you to distribute them. It allows you to distribute the Kiba Pro gem as part of your application and each of your customers to run Kiba Pro.
+
+Email thibaut.barrere+kiba@gmail.com with your specific situation for a quote on the "OEM License".
 
 ### Can you transfer a license?
 
