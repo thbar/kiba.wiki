@@ -68,3 +68,9 @@ transform SamplingTransform, 10
 ```
 
 Like the block form, it can return `nil` to dismiss the row. The class form allows better testability and reusability across your(s) ETL script(s).
+
+### Ability to generate more than one output row per input
+
+In Kiba 2, class transforms can also `yield` an arbitrary number of output rows, in addition to the returned row.
+
+See [PR #44](https://github.com/thbar/kiba/pull/44) for the documentation on that new feature & how to activate.
