@@ -1,6 +1,6 @@
 Kiba Pro `SQLUpsert` destination provides a way to easily "insert or update" rows (one by one).
 
-__Currently tested against__:  PostgreSQL 9.5-9.6 (using `ON CONFLICT UPDATE`). MySQL support coming soon.
+__Currently tested against__:  PostgreSQL 9.5-9.6 (using `ON CONFLICT UPDATE`).
 
 ## Typical use
 
