@@ -17,7 +17,7 @@ A few considerations must be taken into account. Please read below!
 
 ### Do not call `require` inside `Kiba.parse`
 
-My understanding is that `require` is not thread-safe, so calling `require` is especially not recommended in multi-threaded environments.
+My understanding is that `require` is not thread-safe, so calling `require` inside `Kiba.parse` is not recommended in multi-threaded environments.
 
 Do not do this:
 
