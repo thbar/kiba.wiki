@@ -28,9 +28,9 @@ job = Kiba.parse do
 end
 ```
 
-You are advised to eager-load all your dependencies instead.
+You are advised to eager-load all your dependencies instead (e.g. from a Sidekiq initializer, or calling `require` at the top of your files).
 
-### You can reference outer variables from `Kiba.parse`
+### You can pass variables to `Kiba.parse`
 
 It is very common, and definitely allowed, to reference parameters (such as filenames) or live instances (such as Sequel connections) from `Kiba.parse`, in order to condition how your job will run.
 
@@ -78,8 +78,8 @@ It is not recommended to re-use the output of `Kiba.parse` (variable `job` above
 
 If you do so, you may unknowingly end up sharing some form of state between runs (such as variables parameters as described above, or in the way you write ETL components), leading to unexpected results.
 
-### Handle resources properly
+### Close resources explicitly
 
-* Catch failures & close resources if needed
+At time of writing (Kiba 2.0.0), if an error is raised while `Kiba.run` is called, nothing is done by Kiba to close resources that you may have opened during the processing (such as files, database connections, etc).
 
-(TODO: provide more explanations)
+It is for now your responsibility to `rescue` any error that may happen and to close resources that your components may have opened, or to use construct that will automatically close resources on error (such as the block form of `CSV.open`).
