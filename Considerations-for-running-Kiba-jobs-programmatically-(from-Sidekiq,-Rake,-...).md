@@ -13,19 +13,19 @@ end
 Kiba.run(job)
 ```
 
-When doing so, a few special considerations must be taken into account.
+A few considerations must be taken into account. Please read below!
 
-### Avoid calling `require` inside Kiba.parse
+### Do not call `require` inside `Kiba.parse`
 
-It is recommended not to call `require` inside the `Kiba.parse` block, especially in multithreaded environments.
+My understanding is that `require` is not thread-safe, so calling `require` is especially not recommended in multi-threaded environments.
 
-(TODO - provide more explanation)
+You are advised to eager-load all your dependencies.
 
-### You can pass variables to the block
+### You can reference outer variables from `Kiba.parse`
 
-It is very common, and definitely allowed, to leverage parameters (such as filenames) or instances (such as Sequel connections) in order to leverage them from the job definition.
+It is very common, and definitely allowed, to reference parameters (such as filenames) or live instances (such as Sequel connections) from `Kiba.parse`, in order to condition how your job will run.
 
-For instance, this is a common pattern of use:
+For instance, here is a common pattern of use passing 
 
 ```ruby
 require 'kiba-pro/destinations/sql_upsert'
@@ -56,13 +56,18 @@ module ETL
 end
 ```
 
-(TODO: provide more explanations)
+which can be used like this from Sidekiq or Rake:
 
-### Avoid re-use of the job instance
+```ruby
+job = ETL::SyncPartners.setup(my_source_file, my_sequel_connection, logger)
+Kiba.run(job)
+```
 
-It is not recommended to re-use the output of `Kiba.parse` (variable `job` above) for multiple calls to `Kiba.run`, because you may end up sharing some form of state between runs unknowingly, which will cause unexpected results.
+### Avoid re-using the job instance
 
-(TODO: provide more explanations)
+It is not recommended to re-use the output of `Kiba.parse` (variable `job` above) for multiple calls to `Kiba.run`.
+
+If you do so, you may unknowingly end up sharing some form of state between runs (such as variables parameters as described above, or in the way you write ETL components), leading to unexpected results.
 
 ### Handle resources properly
 
