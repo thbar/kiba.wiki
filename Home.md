@@ -3,7 +3,7 @@ Kiba is a lightweight ETL framework, making it easy to write reliable, concise, 
 ## Kiba
 
 * [[How do you define ETL jobs with Kiba?]]
-* [[How do you run your ETL jobs?]]
+* [[Running Kiba jobs from the command line]].
 * [[Considerations for running Kiba jobs inside Sidekiq]].
 * [[Implementing ETL sources]].
 * [[Implementing ETL transforms]].
