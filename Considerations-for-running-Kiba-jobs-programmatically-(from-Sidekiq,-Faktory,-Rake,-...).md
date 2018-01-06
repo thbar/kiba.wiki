@@ -13,7 +13,12 @@ end
 Kiba.run(job)
 ```
 
-A few considerations must be taken into account. Please read below!
+A few considerations must be taken into account. Please read below:
+
+* [Do not call require inside Kiba\.parse](#do-not-call-require-inside-kibaparse)
+* [You can pass variables to Kiba\.parse](#you-can-pass-variables-to-kibaparse)
+* [Avoid re\-using the job instance](#avoid-re-using-the-job-instance)
+* [Close resources explicitly](#close-resources-explicitly)
 
 ### Do not call `require` inside `Kiba.parse`
 
@@ -97,4 +102,3 @@ end
 ```
 
 (here the connection will be returned to the pool automatically).
-
