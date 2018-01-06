@@ -34,7 +34,7 @@ You are advised to eager-load all your dependencies instead (e.g. from a Sidekiq
 
 It is very common, and definitely allowed, to reference parameters (such as filenames) or live instances (such as Sequel connections) from `Kiba.parse`, in order to condition how your job will run.
 
-For instance, here is a common pattern of use passing 
+In the job below, the name of a source file, a live `Sequel` connection, and a `Logger` instance, are passed as parameters then used in the definition:
 
 ```ruby
 require 'kiba-pro/destinations/sql_upsert'
