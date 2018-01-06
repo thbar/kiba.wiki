@@ -4,7 +4,7 @@ To use your Kiba job, you can use the provided command-line:
 bundle exec kiba my-data-processing-script.etl
 ```
 
-If you need to pass parameters to your kiba command-line, check out this [StackOverflow answer](http://stackoverflow.com/questions/32959692/how-to-pass-parameters-into-your-etl-job).
+If you need to pass parameters to your kiba command-line, check out this [StackOverflow answer](http://stackoverflow.com/questions/32959692/how-to-pass-parameters-into-your-etl-job), or [[consider writing your jobs as Kiba.parse blocks|Considerations for running Kiba jobs programmatically (from Sidekiq, Faktory, Rake, ...)]] if you need more flexibility.
 
 This command essentially starts a two-step process:
 
