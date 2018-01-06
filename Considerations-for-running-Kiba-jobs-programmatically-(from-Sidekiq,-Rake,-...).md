@@ -19,7 +19,16 @@ A few considerations must be taken into account. Please read below!
 
 My understanding is that `require` is not thread-safe, so calling `require` is especially not recommended in multi-threaded environments.
 
-You are advised to eager-load all your dependencies.
+Do not do this:
+
+```ruby
+job = Kiba.parse do
+  require 'dsl_extensions/progress_bar'
+  # SNIP
+end
+```
+
+You are advised to eager-load all your dependencies instead.
 
 ### You can reference outer variables from `Kiba.parse`
 
