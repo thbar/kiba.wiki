@@ -47,4 +47,7 @@ end
 
 The combination of pre-processors, sources, transforms, destinations and post-processors defines the data processing pipeline.
 
-Note: you are advised to store your ETL definitions as files with the extension `.etl` (rather than `.rb`). This will make sure you do not end up loading them by mistake from another component (eg: a Rails app).
+How you will store your ETL job definition depends on how you plan to call them:
+
+* You can use the [[kiba command-line|Running Kiba jobs from the command line]], in which case you are advised to store your ETL definitions as files with the extension `.etl` (rather than `.rb`). This will make sure you do not end up loading them by mistake from another component (eg: a Rails app).
+* You can also [[call your Kiba jobs programmatically from Sidekiq or Rake|Considerations for running Kiba jobs programmatically (from Sidekiq, Rake, ...)]], in which case you'll store the definitions in regular `.rb` files and will use the Kiba API to launch the jobs.
