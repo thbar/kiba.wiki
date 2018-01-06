@@ -83,3 +83,18 @@ If you do so, you may unknowingly end up sharing some form of state between runs
 At time of writing (Kiba 2.0.0), if an error is raised while `Kiba.run` is called, nothing is done by Kiba to close resources that you may have opened during the processing (such as files, database connections, etc).
 
 It is for now your responsibility to `rescue` any error that may happen and to close resources that your components may have opened, or to use construct that will automatically close resources on error (such as the block form of `CSV.open`).
+
+When applicable, you can also wrap the call to `Kiba.run` by a block-construct to automatically close the resources you need, e.g:
+
+```ruby
+allocate_connection_from_pool do |connection|
+  job = Kiba.parse do
+    source SQL, connection: connection
+    # SNIP
+  end
+  Kiba.run(job)
+end
+```
+
+(here the connection will be returned to the pool automatically).
+
