@@ -65,7 +65,7 @@ module ETL
 end
 ```
 
-You can then call your job from Sidekiq or Rake:
+You can then call your job programmatically:
 
 ```ruby
 job = ETL::SyncPartners.setup(my_source_file, my_sequel_connection, logger)
