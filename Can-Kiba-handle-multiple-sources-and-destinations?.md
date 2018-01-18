@@ -36,6 +36,8 @@ transform do |row|
 end
 ```
 
+If you do so, you will have to pass enough data (or meta-data) to determine what type of data massaging is needed for a specific row.
+
 ### Multiple destinations
 
 In a similar fashion, each row reaching the end of the pipeline will be passed to each declared destination, in the declaration order.
