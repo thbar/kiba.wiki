@@ -14,7 +14,7 @@ then at runtime, each source will be read sequentially by Kiba.
 
 This means that your first transform will get the first row yield by the first source, then the second row yield by the first source, etc, then the first row yield by the second source, etc etc.
 
-### Dealing with different source output formats
+#### Dealing with different source output formats
 
 While this can be convenient, this also means that your pipeline may have to deal with rows that are initially formatted differently, and you may have to reformat the rows dynamically, based on which source they are coming from, e.g: 
 
@@ -25,6 +25,53 @@ transform do |row|
     { ... }
   else
     { ... }
+  end
+end
+```
+
+### Multiple destinations
+
+In a similar fashion, each row reaching the end of the pipeline will be passed to each declared destination, in the declaration order.
+
+If you have 2 destinations:
+
+```ruby
+destination MyFirstDestination, config
+destination MySecondDestination, config
+```
+
+then the row will first be passed to the first destination, and to the second right after.
+
+:warning: be careful that if the first destination modifies the row (which is usually not recommended as a destination), the second destination will process the modified version of the row.
+
+#### This is nice but my destinations have different formats, how do I handle this?
+
+A common trick (for instance used in [Kiba Pro SQL BulkInsertDestination](https://github.com/thbar/kiba/wiki/SQL-Bulk-Insert-Destination)) is to have your destination pass a `row_pre_processor` lambda, which allows to adapt the data to what the specific destination needs.
+
+This even allows to target different tables in a given database, like this:
+
+```ruby
+destination Kiba::Pro::Destinations::SQLBulkInsert,
+  table: 'orders',
+  row_pre_processor: -> (row) { row.except(:line_items }
+destination Kiba::Pro::Destinations::SQLBulkInsert,
+  table: 'order_line_items',
+  row_pre_processor: -> (row) { row.only(:line_items }
+```
+
+To implement such a pre processor, you can use the following canvas:
+
+```ruby
+class MyDestination
+  attr_reader :row_pre_processor
+
+  def initialize(row_pre_processor: nil)
+    @row_pre_processor = row_pre_processor
+  end
+
+  def write(row)
+    row = row_pre_processor ? row_pre_processor.call(row) : row
+    # do processing here
   end
 end
 ```
