@@ -30,3 +30,5 @@ class MyCsvDestination
   end
 end
 ```
+
+Note that you do not have to pass the row back as a result (unlike on transforms), because the return of `write(row)` on a destination is currently ignored.
