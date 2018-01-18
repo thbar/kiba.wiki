@@ -23,7 +23,7 @@ This means that your first transform will see:
 
 ### Dealing with different source output formats
 
-While this can be convenient, this also means that your pipeline may have to deal with rows that are initially formatted differently, and you may have to reformat the rows dynamically, based on which source they are coming from, e.g: 
+While having multiple sources can be convenient, it also means that your pipeline may have to deal with rows that are initially formatted differently, and you may have to reformat the rows dynamically, based on which source they are coming from, e.g: 
 
 ```ruby
 # assuming that your sources are passing some meta-data
