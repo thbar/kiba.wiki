@@ -26,7 +26,8 @@ This means that your first transform will see:
 While this can be convenient, this also means that your pipeline may have to deal with rows that are initially formatted differently, and you may have to reformat the rows dynamically, based on which source they are coming from, e.g: 
 
 ```ruby
-# assuming that your sources are passing some meta-data to determine which source a row comes from
+# assuming that your sources are passing some meta-data
+# to determine which source a row comes from
 transform do |row|
   if row.fetch(:meta_source) == MySource
     { ... }
