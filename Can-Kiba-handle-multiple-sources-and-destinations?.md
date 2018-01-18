@@ -1,6 +1,6 @@
 This is a somewhat frequent question. The answer is yes, but please read along to understand how things work in that area.
 
-### Multiple sources behaviour
+## Multiple sources behaviour
 
 If you declare multiple sources, like this:
 
@@ -21,7 +21,7 @@ This means that your first transform will see:
 5. ...
 6. The last row yield by the last source.
 
-#### Dealing with different source output formats
+### Dealing with different source output formats
 
 While this can be convenient, this also means that your pipeline may have to deal with rows that are initially formatted differently, and you may have to reformat the rows dynamically, based on which source they are coming from, e.g: 
 
@@ -39,7 +39,7 @@ end
 
 If you do so, you will have to pass enough data (or meta-data) to determine what type of data massaging is needed for a specific row.
 
-### Multiple destinations
+## Multiple destinations
 
 In a similar fashion, each row reaching the end of the pipeline will be passed to each declared destination, in the declaration order.
 
@@ -54,7 +54,7 @@ then the row will first be passed to the first destination, and to the second ri
 
 :warning: be careful that if the first destination modifies the row (which is usually not recommended as a destination), the second destination will process the modified version of the row.
 
-#### This is nice but my destinations have different formats, how do I handle this?
+### This is nice but my destinations have different formats, how do I handle this?
 
 A common trick (for instance used in [Kiba Pro SQL BulkInsertDestination](https://github.com/thbar/kiba/wiki/SQL-Bulk-Insert-Destination)) is to have your destination pass a `row_pre_processor` lambda, which allows to adapt the data to what the specific destination needs.
 
