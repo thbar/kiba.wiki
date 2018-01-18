@@ -14,6 +14,8 @@ then at runtime, each source will be read sequentially by Kiba.
 
 This means that your first transform will get the first row yield by the first source, then the second row yield by the first source, etc, then the first row yield by the second source, etc etc.
 
+### Dealing with different source output formats
+
 While this can be convenient, this also means that your pipeline may have to deal with rows that are initially formatted differently, and you may have to reformat the rows dynamically, based on which source they are coming from, e.g: 
 
 ```ruby
