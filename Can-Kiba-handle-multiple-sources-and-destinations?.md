@@ -14,12 +14,12 @@ then at runtime, each source will be read sequentially by Kiba.
 
 This means that your first transform will see:
 
-1. The first row yield by the first source
-2. The second row yield by the first source
+1. The first row yield by the first source.
+2. The second row yield by the first source.
 3. ...
-4. The first row yield by the second source
+4. The first row yield by the second source.
 5. ...
-6. The last row yield by the last source
+6. The last row yield by the last source.
 
 #### Dealing with different source output formats
 
