@@ -28,6 +28,8 @@ Kiba Pro provides commercially supported extensions to Kiba:
 * [[SQL Source]]
 * [[SQL Upsert Destination]]
 * [[SQL Bulk Insert Destination]]
+* S3 components (soon)
+* Data profiling tools (soon)
 * [Changelog](https://github.com/thbar/kiba/blob/master/Pro-Changes.md)
 * [[Commercial FAQ]]
 
