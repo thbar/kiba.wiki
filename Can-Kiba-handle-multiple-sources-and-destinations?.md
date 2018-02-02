@@ -85,3 +85,31 @@ class MyDestination
   end
 end
 ```
+
+### Is it possible to route rows programmatically to a specific destination?
+
+Yes - you can use a pre-processor to determine if the row should be sent to a destination or another:
+
+```ruby
+destination MyDestination,
+  table: 'active_customers',
+  row_pre_processor: -> (r) { r.fetch(:status) == 'active' ? r : nil }
+
+destination MyDestination,
+  table: 'inactive_customers',
+  row_pre_processor: -> (r) { r.fetch(:status) == 'inactive' ? r : nil }
+```
+
+Then your destination must pre-process the row and do nothing if the result is nil:
+
+```ruby
+class MyDestination
+  def initialize(table:, row_pre_processor: nil)
+
+  def write(row)
+    row = row_pre_processor ? row_pre_processor.call(row) : row
+    return unless row
+    # do the writing job here
+  end
+end
+```
