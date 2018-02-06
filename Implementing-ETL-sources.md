@@ -21,11 +21,11 @@ class MyCsvSource
   end
 
   def each
-    csv = CSV.open(input_file, headers: true, header_converters: :symbol)
-    csv.each do |row|
-      yield(row.to_hash)
+    CSV.open(input_file, headers: true, header_converters: :symbol) do |csv|
+      csv.each do |row|
+        yield(row.to_hash)
+      end
     end
-    csv.close
   end
 end
 ```
