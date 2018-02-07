@@ -29,8 +29,11 @@ Kiba Pro provides commercially supported extensions to Kiba:
 * [[SQL Source]]
 * [[SQL Upsert Destination]]
 * [[SQL Bulk Insert Destination]]
-* S3 components (soon)
-* Data profiling tools (soon)
+* Generic Paginating HTTP source (incubated)
+* Data profiling tools (incubated)
+* S3 components (incubated)
+* CPU & memory profiler (soon)
+* Sources & destinations for CRM such as BMC Remedy AR System (custom work)
 * [Changelog](https://github.com/thbar/kiba/blob/master/Pro-Changes.md)
 * [[Commercial FAQ]]
 
