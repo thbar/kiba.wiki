@@ -16,7 +16,7 @@ Kiba is a lightweight ETL framework, making it easy to write reliable, concise, 
 [Kiba Common](https://github.com/thbar/kiba-common) is an OSS companion gem to Kiba, bringing commonly used features to Kiba:
 
 * [Enumerable Source](https://github.com/thbar/kiba-common#kibacommonsourcesenumerable) (turn any enumerable into a stream of rows)
-* [Enumerable Exploder](https://github.com/thbar/kiba-common#kibacommontransformsenumerableexploder) (transforms an enumerable input row e.g. an array, into a sequence of output rows)
+* [Enumerable Exploder](https://github.com/thbar/kiba-common#kibacommontransformsenumerableexploder) (explodes an array into a sequence of output rows)
 * [Source Transform Adapter](https://github.com/thbar/kiba-common/blob/master/README.md#kibacommontransformssourcetransformadapter) (allows to dynamically create sources, using input rows as their parameters for instantiation)
 * [CSV Destination](https://github.com/thbar/kiba-common#kibacommondestinationscsv)
 * [[How to add logging to Kiba?]]
