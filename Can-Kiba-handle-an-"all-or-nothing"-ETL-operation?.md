@@ -37,7 +37,7 @@ If the kiba process crashes, the transaction should be rollbacked, but you'll ha
 
 ## With a custom call
 
-A better way to achieve this, though, would be to use the [programmatic API [[Considerations for running Kiba jobs programmatically (from Sidekiq, Faktory, Rake, ...)]].
+A better way to achieve this, though, would be to use the [[programmatic API|Considerations for running Kiba jobs programmatically (from Sidekiq, Faktory, Rake, ...)]].
 
 This way you can write:
 
