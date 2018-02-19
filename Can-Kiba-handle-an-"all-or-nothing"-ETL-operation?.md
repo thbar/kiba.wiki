@@ -1,6 +1,6 @@
 You may come across a requirement whereby every single transform or load operation needs to success in order for the whole pipeline to be considered a success, and upon any error, the entire pipeline needs to be aborted.
 
-If you're working with ActiveRecord as a destination, the following is a potential approach:
+If you're working with ActiveRecord as a destination, the following are some potential approaches:
 
 # Using a transaction
 
@@ -52,7 +52,7 @@ end
 
 This is much more elegant, because you get automatic rollback in case of error.
 
-### Using some form of temporary table
+# Using some form of temporary table
 
 For more advanced needs, you could also rely on a [temporary table](http://www.postgresqltutorial.com/postgresql-temporary-table/).
 
