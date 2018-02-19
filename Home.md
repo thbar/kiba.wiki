@@ -10,6 +10,7 @@ Kiba is a lightweight ETL framework, making it easy to write reliable, concise, 
 * [[Implementing ETL destinations]].
 * [[Implementing pre and post-processors]].
 * [[Can Kiba handle multiple sources and destinations?]]
+* [[Can Kiba handle an "all-or-nothing" ETL operation?]]
 
 ## Kiba Common
 
