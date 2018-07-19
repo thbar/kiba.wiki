@@ -13,6 +13,8 @@ end
 Kiba.run(job)
 ```
 
+If you implement jobs this way instead of using command-line, they also become testable "in-process", which make tests much faster than shelling out to a command, and also make mocking much easier.
+
 A few considerations must be taken into account. Please read below:
 
 * [Do not call require inside Kiba\.parse](#do-not-call-require-inside-kibaparse)
