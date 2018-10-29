@@ -34,7 +34,7 @@ Coming Soon.
 
 ### What happens if my subscription lapses?
 
-You must have an active subscription to run Kiba Pro or Enterprise. After a one week grace period, you'll lose access to the gem server and priority support. You won't get any more updates or bug fixes and 'bundle install' won't work anymore.
+You must have an active subscription to run Kiba Pro. After a one week grace period, you'll lose access to the gem server and priority support. You won't get any more updates or bug fixes and 'bundle install' won't work anymore.
 
 ### Can I distribute Kiba Pro to my customers?
 
