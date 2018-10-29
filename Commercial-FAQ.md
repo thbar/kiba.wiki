@@ -32,6 +32,10 @@ As a contractor you are covered by your customer’s license, and are allowed to
 
 Coming Soon.
 
+### What happens if my subscription lapses?
+
+You must have an active subscription to run Kiba Pro or Enterprise. After a one week grace period, you'll lose access to the gem server and priority support. You won't get any more updates or bug fixes and 'bundle install' won't work anymore.
+
 ### Can I distribute Kiba Pro to my customers?
 
 This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
