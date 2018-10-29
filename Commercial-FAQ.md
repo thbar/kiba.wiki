@@ -12,25 +12,21 @@ Link Coming Soon.
 
 ### How does Kiba Pro licensing work?
 
-Every organization running Kiba Pro on its own servers must have a "Developer License".
+Every organization running Kiba Pro on its own servers must have a "Standard License".
 
-The price is based on the number of "Developers" working on the projects leveraging Kiba Pro.
+The price is 950€/year, excluding EU VAT if applicable.
 
 There's no limit to the number of servers or environments used by that organization (production, staging, development).
 
-The "Developer License" grants the rights to use Kiba Pro in an unlimited number of applications and SaaS projects and for Licensee chosen number of developers to work on the source code. 
+The "Standard License" grants the rights to use Kiba Pro in an unlimited number of applications and SaaS projects and for Licensee chosen number of developers to work on the source code.
 
 ### I am working on a app as a contract job for my client. Which license is required?
 
 As a contractor you are covered by your customer’s license, and are allowed to work with our software on their behalf. Your customer needs to own the License as the project will be served from their premises, however you can purchase it by entering your customer´s name in the Licensee filed when you are in our checkout.
 
-### How is "Developer" defined?
-
-"Developer" is defined here as "any person who will be working with the Kiba Pro API, components and/or source code of the Software in any capacity including, but not limited to, developers, data engineers, designers, testers and others who make use of the Software either in the planning, development, production, maintenance or any other phases".
-
 ### How do I buy Kiba Pro?
 
-Coming Soon.
+Fill [this form](https://goo.gl/forms/aUjBXt1m3v36q5n82) and I'll get back to you as soon as possible.
 
 ### What happens if my subscription lapses?
 
@@ -40,11 +36,13 @@ You must have an active subscription to run Kiba Pro. After a one week grace per
 
 This is a common requirement for "on-site installs" or "appliances" sold to large corporations.
 
-The "Developer License" is only appropriate for SaaS usage as it does not allow distribution.
+The "Standard License" is only appropriate for SaaS usage as it does not allow distribution.
 
-Kiba Pro has an "OEM License" option which does allow you to distribute them. It allows you to distribute the Kiba Pro gem as part of your application and each of your customers to run Kiba Pro.
+Kiba Pro has an "Appliance/OEM License" option which does allow you to distribute them. It allows you to distribute the Kiba Pro gem as part of your application and each of your customers to run Kiba Pro.
 
-Email thibaut.barrere+kiba@gmail.com with your specific situation for a quote on the "OEM License".
+Price for the Appliance/OEM License is 9,500€/year (excluding EU VAT which may apply).
+
+To buy this license, [fill the form](https://goo.gl/forms/aUjBXt1m3v36q5n82) and I'll get back to you very soon.
 
 ### Can you transfer a license?
 
