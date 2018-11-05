@@ -96,6 +96,8 @@ For instance:
 * The EnumerableExploder, similarly, could be used for pretty much anything.
 * This opens the door to provide more composable & more reusable components to Kiba users, or as part of Kiba Common or Kiba Pro.
 
+Here's another example from the tests: https://github.com/thbar/kiba/blob/d08b311079b63a99d0275b44e108a305d06e5753/test/test_streaming_runner.rb
+
 ## How to enable the StreamingRunner
 Using the new runner is opt-in. You'll have to do:
 
