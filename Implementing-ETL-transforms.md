@@ -73,5 +73,4 @@ Like the block form, it can return `nil` to dismiss the row. The class form allo
 
 In Kiba 2, class transforms can also `yield` an arbitrary number of output rows, in addition to the returned row.
 
-See [ETL Transforms: Generate more than one output row per input
-](https://github.com/thbar/kiba/wiki/ETL-Transforms:-Generate-more-than-one-output-row-per-input) for the documentation on that new feature & how to activate.
+See [[How to yield more than one output row per input row in a transform?]] for the documentation on that new feature & how to activate.
