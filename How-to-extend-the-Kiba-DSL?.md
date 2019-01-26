@@ -5,7 +5,7 @@ The default Kiba DSL only includes a very limited set of DSL keywords, namely:
 - `pre_process`
 - `post_process`
 
-It can be very useful, though, to create new keywords for scenarios which involve a lot of reuse.
+It can be useful, though, to create new keywords for scenarios which involve a lot of reuse.
 
 Here is how to create modular blocks of DSL reuse, in a way that restricts conflicts & pollution:
 
