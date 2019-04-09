@@ -27,6 +27,8 @@ Kiba is a lightweight ETL framework, making it easy to write reliable, concise, 
 
 ## Kiba Pro
 
+See [[Commercial FAQ]] for license, pricing and how to purchase.
+
 Kiba Pro provides commercially supported extensions to Kiba:
 
 * [[SQL Source]]
@@ -39,7 +41,7 @@ Kiba Pro provides commercially supported extensions to Kiba:
 * S3 components (soon)
 * CPU & memory profiler (soon)
 * Sources & destinations for CRM such as BMC Remedy AR System (custom work)
-* [Changelog](https://github.com/thbar/kiba/blob/master/Pro-Changes.md)
-* [[Commercial FAQ]]
+
+[See Changelog](https://github.com/thbar/kiba/blob/master/Pro-Changes.md).
 
 Subscribing to Kiba Pro also helps me developing Kiba and Kiba Common!
