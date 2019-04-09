@@ -8,7 +8,7 @@ There's no free trial but we do offer a 14 day period with full refund if it doe
 
 ### What is the license?
 
-Link Coming Soon.
+The terms are available at https://github.com/thbar/kiba/blob/master/COMM-LICENSE.md.
 
 ### How does Kiba Pro licensing work?
 
