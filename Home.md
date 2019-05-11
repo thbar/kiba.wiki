@@ -42,6 +42,9 @@ Kiba Pro provides commercially supported extensions to Kiba:
 * CPU & memory profiler (soon)
 * Sources & destinations for CRM such as BMC Remedy AR System (custom work)
 
+Please see:
+* [[How to install Kiba Pro]]
+
 [See Changelog](https://github.com/thbar/kiba/blob/master/Pro-Changes.md).
 
 Subscribing to Kiba Pro also helps me developing Kiba and Kiba Common!
