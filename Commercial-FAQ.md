@@ -18,7 +18,7 @@ The price is 950€/year, excluding EU VAT if applicable.
 
 There's no limit to the number of servers or environments used by that organization (production, staging, development).
 
-The "Standard License" grants the rights to use Kiba Pro in an unlimited number of applications and SaaS projects and for Licensee chosen number of developers to work on the source code.
+The "Standard License" grants the rights to use Kiba Pro in an unlimited number of applications and SaaS projects, as long as this is done on your own premises.
 
 ### I am working on a app as a contract job for my client. Which license is required?
 
