@@ -6,7 +6,7 @@ Once you have this token, update your `Gemfile` as follows:
 
 ```ruby
 source 'https://dl.cloudsmith.io/basic/logeek/kiba-pro/ruby' do
-  gem 'kiba-pro', '~> 1.0.0'
+  gem 'kiba-pro', '~> 1.1.0'
 end
 ```
 
