@@ -1,6 +1,6 @@
 Kiba Pro `SQL` source provides an efficient way to read large volumes of rows.
 
-__Currently tested against__: PostgreSQL 9.3-9.6 (MySQL should work fine too), Ruby 2.2-2.5.
+__Currently tested against__: PostgreSQL 9.3+ (MySQL should work fine too), Ruby 2.2-2.5.
 
 Here is a typical use (wrapping the Sequel connection in a block to ensure automatic close after processing):
 
