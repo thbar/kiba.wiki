@@ -82,7 +82,7 @@ end
 Which can then be used:
 
 ```ruby
-source DirectoryLister, dir_pattern: '*.csv'
+source DirectoryLister, dir_pattern: '*.xml'
 transform XMLReader
 transform XMLSearcher, selector: '/invoices/invoice'
 transform EnumerableExploder
