@@ -1,8 +1,13 @@
 Kiba ETL est un outil léger pour la conception de pipelines de traitement de données avec Ruby.
 
-Le DSL proposé encourage la création de composants (sources/transformées/destinations) réutilisables et testables, ce qui permet de réduire le coût total de conception et de maintenance.
+Le DSL proposé par Kiba encourage la création de composants (sources/transformées/destinations) réutilisables et testables, ce qui permet de réduire le coût total de conception et de maintenance.
 
 Ruby dispose de nombreuses librairies pré-existantes. Cette versatilité est particulièrement utile dans le domaine de l'ETL, qui implique de se connecter à des systèmes variés, et de travailler dans des formats nombreux.
+
+Kiba ETL se compose de 3 parties:
+- Kiba (OSS) - the core part
+- Kiba Common (OSS) - commonly used components 
+- Kiba Pro (Commercial)
 
 Le développement de Kiba ETL est fundé par LoGeek SARL, une société française de consulting, qui édite également Kiba Pro.
 
