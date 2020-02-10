@@ -1,0 +1,3 @@
+[[Home]] | [[Core Concepts]] | [[Defining jobs|How to define ETL jobs with Kiba]] | [[Running jobs|How to run ETL jobs with Kiba]] | [[Writing sources|Implementing ETL sources]] | [[Writing transforms|Implementing ETL transforms]] | [[Writing destinations|Implementing ETL destinations]] | [[Implementation Guidelines]] | [[Kiba Pro|https://github.com/logeek/kiba-wiki-private/wiki#kiba-pro]]
+
+This wiki is tracked by git and publicly editable.  You are welcome to fix errors and typos.  Any defacing or vandalism of content will result in your changes being reverted and you being blocked.

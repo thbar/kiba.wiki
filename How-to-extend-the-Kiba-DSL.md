@@ -52,3 +52,4 @@ See examples of this use of pattern:
 - Kiba Common: https://github.com/thbar/kiba-common/tree/master/lib/kiba-common/dsl_extensions (logger & show_me extensions)
 - Kiba: https://github.com/thbar/kiba/blob/master/lib/kiba/dsl_extensions/config.rb (more advanced)
 
+Next: [[Can Kiba handle multiple sources and destinations?]]

@@ -1,6 +1,10 @@
-Kiba Pro `SQLUpsert` destination provides a way to easily "insert or update" rows (one by one).
+Kiba Pro `SQLUpsert` destination provides a way to easily "insert or update" rows, one by one (no batching).
 
-__Currently tested against__:  PostgreSQL 9.5-9.6 (using `ON CONFLICT UPDATE`).
+__Currently tested against__:  PostgreSQL 9.5+ (requires `ON CONFLICT UPDATE`), Ruby 2.4-2.7.
+
+__Requirements__: make sure to add those to your `Gemfile`:
+* `sequel` gem
+* `pg` gem
 
 ## Typical use
 
@@ -9,11 +13,15 @@ Here we will insert products if their SKU isn't present yet and will update them
 ```ruby
 require 'kiba-pro/destinations/sql_upsert'
 
-destination Kiba::Pro::Destination::SQLUpsert,
-  # NOTE: you can also pass a live Sequel connection instead of the database url
-  database: ENV.fetch('DATABASE_URL'),
-  table: :products,
-  unique_key: :sku
+Sequel.connect(connection_config) do |db|
+  Kiba.run(Kiba.parse do
+    # SNIP
+    destination Kiba::Pro::Destination::SQLUpsert,
+      database: db,
+      table: :products,
+      unique_key: :sku
+  end)
+end
 ```
 
 ## Update data vs Insert data

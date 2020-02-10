@@ -52,7 +52,7 @@ destination MySecondDestination, config
 
 then the row will first be passed to the first destination, and to the second right after.
 
-:warning: Be careful that if the first destination modifies the row (which is usually not recommended as a destination), the second destination will process the modified version of the row.
+_:warning: Be careful that if the first destination modifies the row (which is usually not recommended as a destination), the second destination will process the modified version of the row._
 
 ### My destinations have different formats, how do I handle this?
 

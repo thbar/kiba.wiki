@@ -1,10 +1,15 @@
 Kiba Pro `SQLBulkInsert` destination tightly integrates with the [Sequel](https://github.com/jeremyevans/sequel) rubygem in order to provide an efficient & flexible way to insert large batches of row.
 
-Since Kiba Pro v1.1, you can also achieve batch upsert on Postgres (via `INSERT ON CONFLICT`) - see notes below for more information.
+You can also achieve batch upserts on Postgres (via `INSERT ON CONFLICT`) and on MYSQL (via `ON DUPLICATE KEY UPDDATE`). More information below.
 
-__Currently tested against__: PostgreSQL 9.5-11, MySQL 5.5-8, Ruby 2.2-2.6.
+__Currently tested against__: PostgreSQL 9.5+, MySQL 5.5+, Ruby 2.4-2.7.
 
-__Important note__: all the rows must be `Hash` instances with exactly the same keys. An error will be raised otherwise.
+__Requirements__: make sure to add those to your `Gemfile`:
+* `sequel` gem
+* `pg` gem (if you connect to Postgres)
+* `mysql2` gem (if you connect to MySQL)
+
+__Important note__: all the rows must be `Hash` instances with **exactly the same keys**. An error will be raised otherwise.
 
 ## Typical use
 
@@ -12,8 +17,8 @@ __Important note__: all the rows must be `Hash` instances with exactly the same 
 require 'kiba-pro/destinations/sql_bulk_insert'
 
 destination Kiba::Pro::Destinations::SQLBulkInsert,
-  # NOTE: a live Sequel connection can also be passed here instead
-  database: ENV.fetch('DATABASE_URL'),
+  # NOTE: a live Sequel connection must be passed here
+  database: db,
   table: :products,
   buffer_size: 20_000
 ```
@@ -48,9 +53,22 @@ destination Kiba::Pro::Destinations::SQLBulkInsert,
   before_flush: -> { first_destination.flush }
 ```
 
+## MySQL "ON DUPLICATE KEY UPDATE" support
+
+You can use the `dataset` keyword parameter to dynamically adjust the target dataset and use `ON DUPLICATE KEY UPDATE`:
+
+```ruby
+destination Kiba::Pro::Destinations::SQLBulkInsert,
+  dataset: -> (dataset) {
+    dataset.on_duplicate_key_update(:column_name)
+  }
+```
+
+See [Sequel MySQL related documentation](https://www.rubydoc.info/github/jeremyevans/sequel/Sequel%2FMySQL%2FDatasetMethods:on_duplicate_key_update) for full syntax.
+
 ## Postgres "INSERT ON CONFLICT" support
 
-Kiba Pro v1.1 adds a `dataset` keyword parameter to let you dynamically adjust the target dataset:
+You can use the `dataset` keyword parameter to dynamically adjust the target dataset:
 
 ```ruby
 destination Kiba::Pro::Destinations::SQLBulkInsert,
@@ -89,6 +107,7 @@ dataset.insert_conflict(
 To replace all columns except a few, here is a nice trick:
 
 ```ruby
+# NOTE: this requires Ruby 2.6+
 update_clause = (db[:items].columns - [:id]).to_h { |c| [c, Sequel[:excluded][c] }
 
 source Kiba::Pro::Destinations::SQLBulkInsert,

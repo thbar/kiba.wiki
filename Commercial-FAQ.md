@@ -26,7 +26,7 @@ As a contractor you are covered by your customer’s license, and are allowed to
 
 ### How do I buy Kiba Pro?
 
-Fill [this form](https://goo.gl/forms/aUjBXt1m3v36q5n82) and I'll get back to you as soon as possible.
+Head over [[https://www.logeek.fr]] and click the "Purchase" button.
 
 ### What happens if my subscription lapses?
 
@@ -42,7 +42,7 @@ Kiba Pro has an "Appliance/OEM License" option which does allow you to distribut
 
 Price for the Appliance/OEM License is 9,500€/year (excluding EU VAT which may apply).
 
-To buy this license, [fill the form](https://goo.gl/forms/aUjBXt1m3v36q5n82) and I'll get back to you very soon.
+To buy this license, [fill the Purchase form](https://www.logeek.fr) and I'll get back to you very soon.
 
 ### Can you transfer a license?
 
@@ -57,7 +57,7 @@ Your purchase gets you unique access credentials for downloading the Kiba Pro ge
 
 ### Can I get a refund?
 
-Yes, up to two weeks after purchase. Let us know the reason and maybe we can help but either way it's not a problem. Email thibaut.barrere+kiba@gmail.com.
+Yes, up to two weeks after purchase. Let us know the reason and maybe we can help but either way it's not a problem. Email info@logeek.fr.
 
 ### Can I request a change to the license terms?
 

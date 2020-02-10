@@ -1,33 +1,29 @@
-Pre-processors and post-processors are currently blocks, which get called only once per ETL run:
+Pre-processors and post-processors are code blocks which get called only once per ETL run:
 - Pre-processors get called before the ETL starts reading rows from the sources.
 - Post-processors get invoked after the ETL successfully processed all the rows.
 
-Note that post-processors won't get called if an error occurred earlier.
+_:warning: Post-processors won't get called if an error occurred before them._
+
+These blocks can be used for a variety of tasks.
+
+For instance, one can handling a form of reporting this way:
 
 ```ruby
 count = 0
+job = Kiba.parse do
+  source MySource, source_config
+  transform do |row|
+    count += 1
+    row
+  end
+  # SNIP
 
-def system!(cmd)
-  fail "Command #{cmd} failed" unless system(cmd)
-end
-
-file = 'my_file.csv'
-sample_file = 'my_file.sample.csv'
-
-pre_process do
-  # it's handy to work with a reduced data set. you can
-  # e.g. just keep one line of the CSV files + the headers
-  system! "sed -n \"1p;25706p\" #{file} > #{sample_file}"
-end
-
-source MyCsv, file: sample_file
-
-transform do |row|
-  count += 1
-  row
-end
-
-post_process do
-  Email.send(supervisor_address, "#{count} rows successfully processed")
+  post_process do
+    Email.send(supervisor_address, "#{count} rows read from source")
+  end
 end
 ```
+
+_:warning: This is an example of why you do not want to re-use the `job` instance between calls to `Kiba.run`. Here the count variable would not be reset!_
+
+Next: [[Implementation Guidelines]]
