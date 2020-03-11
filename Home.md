@@ -51,11 +51,9 @@ Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba 
 
 ### Upcoming components
 
-Roadmap (not in a specific order):
+Roadmap (in no specific order):
 
-* SQL Bulk Lookup
-* Generic Paginating HTTP source
-* Parallel Transform
-* Data profiling tools
-* S3 components
-* CPU & memory profiler
+* SQL Bulk (batched) Keys Lookup
+* Parallelized (multithreaded) Transform
+* Amazon S3 Integration (Source & Destination)
+* Single-Run Locking (avoid concurrent jobs)
