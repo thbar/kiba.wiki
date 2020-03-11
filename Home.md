@@ -39,7 +39,7 @@ Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba 
 
 * [[SQL Source]]
 * [[SQL Upsert Destination]]
-* [[SQL Bulk Insert Destination]]
+* [[SQL Bulk Insert/Upsert Destination]]
 
 ### Purchasing, installation, misc
 
