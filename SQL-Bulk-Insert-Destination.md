@@ -1,6 +1,6 @@
 Kiba Pro `SQLBulkInsert` destination tightly integrates with the [Sequel](https://github.com/jeremyevans/sequel) rubygem in order to provide an efficient & flexible way to insert large batches of row.
 
-You can also achieve batch upserts on Postgres (via `INSERT ON CONFLICT`) and on MYSQL (via `ON DUPLICATE KEY UPDDATE`). More information below.
+You can also achieve batch upserts on Postgres (via `INSERT ON CONFLICT`) and on MYSQL (via `ON DUPLICATE KEY UPDATE`). More information below.
 
 __Currently tested against__: PostgreSQL 9.5+, MySQL 5.5+, Ruby 2.4-2.7.
 
