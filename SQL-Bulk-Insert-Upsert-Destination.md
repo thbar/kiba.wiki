@@ -47,7 +47,7 @@ These callbacks are mostly useful when you write to 2 destinations at once, with
 first_destination = nil
 
 destination Kiba::Pro::Destinations::SQLBulkInsert,
-  after_read: -> (d) { first_destination = d }
+  after_initialize: -> (d) { first_destination = d }
 
 destination Kiba::Pro::Destinations::SQLBulkInsert,
   before_flush: -> { first_destination.flush }
