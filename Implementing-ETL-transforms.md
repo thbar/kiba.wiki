@@ -47,7 +47,7 @@ While simple in appearance, this is a powerful feature which you can leverage to
 class ExplodingTransform
   def process(row)
     2.times do |i|
-      yield { value: row, value_index: i }
+      yield({ value: row, value_index: i })
     end
     # avoid returning a row (as a normal "process" call)
     # but you could return one if needed
