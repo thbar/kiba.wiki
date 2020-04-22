@@ -56,7 +56,7 @@ _:warning: Be careful that if the first destination modifies the row (which is u
 
 ### My destinations have different formats, how do I handle this?
 
-A common trick (for instance used in [Kiba Pro SQL BulkInsertDestination](https://github.com/thbar/kiba/wiki/SQL-Bulk-Insert-Destination)) is to have your destination pass a `row_pre_processor` lambda, which allows to adapt the data to what the specific destination needs.
+A common trick (for instance used in [Kiba Pro SQL BulkInsertDestination](https://github.com/thbar/kiba/wiki/SQL-Bulk-Insert-Upsert-Destination)) is to have your destination pass a `row_pre_processor` lambda, which allows to adapt the data to what the specific destination needs.
 
 This even allows to target different tables in a given database, like this:
 
