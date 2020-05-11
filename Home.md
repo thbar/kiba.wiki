@@ -57,4 +57,3 @@ Roadmap (in no specific order):
 * SQL Bulk (batched) Keys Lookup
 * Parallelized (multithreaded) Transform
 * Amazon S3 Integration (Source & Destination)
-* Single-Run Locking (avoid concurrent jobs)
