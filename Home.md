@@ -40,6 +40,7 @@ Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba 
 * [[SQL Source]]
 * [[SQL Upsert Destination]]
 * [[SQL Bulk Insert/Upsert Destination]]
+* [[File Lock]] (avoids concurrent ETL jobs)
 
 ### Purchasing, installation, misc
 
