@@ -1,5 +1,3 @@
-## Context of use
-
 `FileLock` provides an easy way to ensure a single block of code runs at a given time on a given server, something which is often needed for ETL jobs. For instance:
 * You may have long-running incremental data synchronisation jobs, which will store a `last_updated_at` timestamp on disk. You would not want this timestamp to be modified by two concurrent jobs (or the data synchronisation would not work as expected).
 * You may query a remote resource (server etc), for which you may need to avoid more than one connection at a given time.
