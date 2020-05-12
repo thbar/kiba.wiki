@@ -37,8 +37,23 @@ transform Kiba::Pro::Transforms::ParallelTransform,
 
 ## Technical notes
 
+### Processing
+
+In its current form, the transform will buffer N rows (up to `concurrency`) then will trigger the processing using N threads. The current implementation relies on the default global thread pool created automatically by `concurrent-ruby`. Future versions of this component may let you override that to use a custom thread pool instead.
+
 ### Exception handling
+
+At the moment, exceptions are handled differently if there is a single row leading to an exception vs more than one.
+
+If an exception is raised in a thread processing a single row (in a given batch), that exception will be caught then re-raised in the thread calling `Kiba.run`, once the processing for all rows is complete.
+
+If more than one exception occur in the processing of a given batch, these exceptions will be caught in each thread, then wrapped into a `Concurrent::MultipleErrors` (see [doc](https://ruby-concurrency.github.io/concurrent-ruby/master/Concurrent/MultipleErrors.html)).
+
+:warning: It must be noted that `Concurrent::MultipleErrors` could at some point contain a non-`StandardError` exception (such as `Exception`). If you `rescue Concurrent::MultipleErrors`, it is currently your responsibility to check out each individual error and make sure to re-raise if such an exception is contained (see [Rescue StandardError, Not Exception](https://thoughtbot.com/blog/rescue-standarderror-not-exception)). Future versions of this component may improve that, but in the meantime be careful about that.
 
 ### Handling timeouts
 
+### Handling process termination
+
 ### Working with Sidekiq
+
