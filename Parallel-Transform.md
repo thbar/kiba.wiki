@@ -26,3 +26,19 @@ job = Kiba.parse do
   # SNIP
 end
 ```
+
+The `parallel_transform` call is actually a shortcut for:
+
+```ruby
+transform Kiba::Pro::Transforms::ParallelTransform,
+  concurrency: 10,
+  on_row: -> (r) { ... transform code ... }
+```
+
+## Technical notes
+
+### Exception handling
+
+### Handling timeouts
+
+### Working with Sidekiq
