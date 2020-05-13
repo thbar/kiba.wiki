@@ -72,6 +72,14 @@ Once a given batch is complete, the parallel transform checks if exceptions occu
 
 ### Handling timeouts
 
+It is recommended to ensure you set proper timeouts on your queries (especially if you work with Sidekiq, which is intended to use with shorter jobs compared to e.g. Rake tasks).
+
+That said: **Do not use Ruby's `Timeout`** ([doc](https://ruby-doc.org/stdlib-2.6.6/libdoc/timeout/rdoc/Timeout.html)) inside your code. It is a **dangerous API** (see [here](http://www.mikeperham.com/2015/05/08/timeout-rubys-most-dangerous-api/), [here](https://jvns.ca/blog/2015/11/27/why-rubys-timeout-is-dangerous-and-thread-dot-raise-is-terrifying/) or again [here](https://medium.com/@adamhooper/in-ruby-dont-use-timeout-77d9d4e5a001)).
+
+Instead, use lower-level timeouts, specific to each library.
+
+You can find a greatly detailed list in the [Ultimate Guide to Ruby Timeouts](https://github.com/ankane/the-ultimate-guide-to-ruby-timeouts).
+
 ### Handling process termination
 
 ### Working with Sidekiq
