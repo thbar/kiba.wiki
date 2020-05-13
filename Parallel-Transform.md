@@ -62,7 +62,9 @@ The order of the input rows is kept in the output rows (a characteristic which i
 
 ### Exception handling
 
-Exceptions not rescued inside the code block will be intercepted by the parallel transform, then **re-raised** at the end of each batch (of `max_threads` rows). In a given batch, rows not generating an exception will have the opportunity to see their code block complete (and won't be interrupted, unless the whole process is exiting).
+Exceptions not rescued inside the code block will be intercepted by the parallel transform, then **re-raised** at the end of the batch (of `max_threads` rows), hence stopping the processing.
+
+In a given batch, rows not generating an exception will have the opportunity to see their code block complete (and won't be interrupted, unless the whole process is exiting).
 
 Once a given batch is complete, the parallel transform checks if exceptions occurred:
 * If exactly one exception occurred in a thread, the parallel transform will interrupt the job by raising the very same exception.
