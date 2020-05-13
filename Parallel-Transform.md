@@ -6,7 +6,7 @@ In its current state, it is intended to accelerate ETL transforms doing IO opera
 
 __Currently tested against__: MRI Ruby 2.4-2.7. Not tested strictly speaking against JRuby and TruffleRuby, yet, but will likely work equally (if it does not, get in touch!).
 
-__Requirements__: add `concurrent-ruby` to your `Gemfile`.
+__Requirements__: add `concurrent-ruby` to your `Gemfile` (future implementations may or may not use `concurrent-ruby`).
 
 ## Typical use
 
@@ -18,7 +18,7 @@ job = Kiba.parse do
 
   # SNIP
 
-  parallel_transform(concurrency: 10) do |r|
+  parallel_transform(max_threads: 10) do |r|
     extra_data = get_extra_json_hash_from_http!(r.fetch(:extra_data_url))
     r.merge(extra_data: extra_data)
   end
@@ -31,9 +31,17 @@ The `parallel_transform` call is actually a shortcut for:
 
 ```ruby
 transform Kiba::Pro::Transforms::ParallelTransform,
-  concurrency: 10,
+  max_threads: 10,
   on_row: -> (r) { ... transform code ... }
 ```
+
+The number of threads (defaulting to `10`)  can be adjusted with the `max_threads: xx` option. It is recommended to play with different values on your specific workloads and setups, before deciding what to use. The optimal value will vary largely.
+
+For jobs which are running alone, as their own process (e.g. Rake tasks, cron jobs), your can push the envelope a bit more. For jobs which are part of existing systems (e.g. a sidekiq background job), you have to keep in mind that each ETL job will use N threads, and that other ETL jobs + regular Sidekiq jobs may run at the same time (see [this thread](https://github.com/mperham/sidekiq/issues/3892) for interesting notes). 
+
+In addition to that, your optimal setting will vary depending on which version of Ruby you are using (MRI Ruby, JRuby, TruffleRuby).
+
+As always: measure, measure, measure!
 
 ## Technical notes
 
