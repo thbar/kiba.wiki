@@ -1,7 +1,7 @@
 :warning: This document is a draft
 
 A common requirement during ETL work is to search a SQL column for a given (unique) value, find the corresponding row, then get the value of a second column in that same row. This can be very valuable to:
-* Replace a given business key by the corresponding surrogate key (see [wikipedia page on surrogate keys](https://en.wikipedia.org/wiki/Surrogate_key)) in e.g. a data warehouse.
+* Replace a given business key by the corresponding surrogate key (see [wikipedia page on surrogate keys](https://en.wikipedia.org/wiki/Surrogate_key)) in e.g. a datawarehouse.
 * Help handle relationships conversion (foreign keys) between tables during migrations between databases (e.g. one could keep a `legacy_id` in a new product table, then an invoice line item referring to the `legacy_id` can easily replace that id with the new target id)
 
 Kiba Pro `SQLBulkLookup` provides an easy and efficient way to replace those relations. It handles a large group of rows (batch) at once to avoid N queries, but rather 1 per rows batch.
@@ -56,6 +56,21 @@ Such a transform will give us rows with the following content:
 {external_id: 126, product_id: 3}
 ```
 
+### Behaviour on lookups
 
+By default, to be safe, the transform will raise an error and interrupt the processing if:
+* No matching record is found for the lookup criteria.
+* More than one matching record is found for the lookup criteria.
+* A matching record is found, but the column referred to by `sql_output:` has a `NULL` value
 
+This fail-fast behaviour is here by design to ensure you silently refer to no record in your reports or dataarehouses (but please make sure to always add tests and checks on that type of processing, it is well worth the money).
 
+If your scenario can safely accept missing ids, you can turn on the following option:
+
+```ruby
+transform Kiba::Pro::Transforms::SQLBulkLookup,
+  # SNIP
+  raise_if_no_match: false
+```
+
+There is no switch at the moment to support cases where you would have more than one match. Future "joiner" component may handle that. Please get in touch if you are interested!
