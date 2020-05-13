@@ -38,6 +38,7 @@ Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba 
 ### Available components
 
 * [[SQL Source]]
+* [[SQL Bulk Lookup]] (handles relationship references, many rows at once)
 * [[SQL Upsert Destination]]
 * [[SQL Bulk Insert/Upsert Destination]]
 * [[File Lock]] (avoids concurrent ETL jobs)
