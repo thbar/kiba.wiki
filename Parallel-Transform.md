@@ -6,7 +6,7 @@ __Currently tested against__: MRI Ruby 2.4-2.7. Not tested strictly speaking aga
 
 __Requirements__:
 * Add `concurrent-ruby` to your `Gemfile` (future implementations may or may not use `concurrent-ruby`).
-* Kiba's `StreamingRunner` (the default in v3) must be enabled
+* Kiba's `StreamingRunner` (the default in v3) must be enabled.
 
 ## Typical use
 
