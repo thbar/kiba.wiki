@@ -63,7 +63,7 @@ By default, to be safe, the transform will raise an error and interrupt the proc
 * More than one matching record is found for the lookup criteria.
 * A matching record is found, but the column referred to by `sql_output:` has a `NULL` value
 
-This fail-fast behaviour is here by design to ensure you silently refer to no record in your reports or dataarehouses (but please make sure to always add tests and checks on that type of processing, it is well worth the money).
+This fail-fast behaviour is here by design to ensure that by default, you will not unknowingly create orphan records, which can be harmful in your reports or datawarehouses.
 
 If your scenario can safely accept missing ids, you can turn on the following option:
 
@@ -73,4 +73,4 @@ transform Kiba::Pro::Transforms::SQLBulkLookup,
   raise_if_no_match: false
 ```
 
-There is no switch at the moment to support cases where you would have more than one match. Future "joiner" component may handle that. Please get in touch if you are interested!
+There is no option at the moment to support cases where you would have more than one match. A future "joiner" component may handle that. Please get in touch if you are interested!
