@@ -1,8 +1,6 @@
 :warning: This documentation is in draft mode.
 
-Kiba Pro `ParallelTransform` provides an easy way to process a group of rows at the same time using a pool of threads.
-
-In its current state, it is intended to accelerate ETL transforms doing IO operations such as HTTP requests, by going multithreaded instead of single threaded.
+Kiba Pro `ParallelTransform` provides an easy way to process a group of rows at the same time using a pool of threads. In its current state, it is intended to accelerate ETL transforms doing IO operations such as HTTP requests, by going multithreaded instead of single threaded.
 
 __Currently tested against__: MRI Ruby 2.4-2.7. Not tested strictly speaking against JRuby and TruffleRuby, yet, but will likely work equally (if it does not, get in touch!).
 
@@ -56,19 +54,21 @@ As always: measure, measure, measure!
 
 ### Processing
 
-In its current form, the transform will buffer N rows (up to `concurrency`) then will trigger the processing using N threads. The current implementation relies on the default global thread pool created automatically by `concurrent-ruby`. Future versions of this component may let you override that to use a custom thread pool instead.
+In its current form, the transform will buffer N rows (up to `max_threads`) then will trigger the processing using N threads. The current implementation relies on the default global thread pool created automatically by `concurrent-ruby`. Future versions of this component may let you override that to use a custom thread pool instead.
+
+Rows are processed by batches (sized with `max_threads` rows), which means that the transform will wait for N rows to be accumulated, before running threads.
+
+The order of the input rows is kept in the output rows (a characteristic which is often very helpful in ETL).
 
 ### Exception handling
 
-At the moment, exceptions are handled differently if there is a single row leading to an exception vs more than one.
+Exceptions not rescued inside the code block will be intercepted by the parallel transform, then **re-raised** at the end of each batch (of `max_threads` rows). In a given batch, rows not generating an exception will have the opportunity to see their code block complete (and won't be interrupted, unless the whole process is exiting).
 
-An exception in a given thread does not interrupt the processing for other rows in the same batch. The processing, though, is stopped at the end of the batch, if any row generated an exception.
+Once a given batch is complete, the parallel transform checks if exceptions occurred:
+* If exactly one exception occurred in a thread, the parallel transform will interrupt the job by raising the very same exception.
+* If multiple exceptions occurred during the batch, the parallel transform will also interrupt the job, this time by wrapping all the exceptions in a single `Concurrent::MultipleErrors` (see [doc](https://ruby-concurrency.github.io/concurrent-ruby/master/Concurrent/MultipleErrors.html)).
 
-If an exception is raised in a thread processing a single row (in a given batch), that exception will be caught then re-raised in the thread calling `Kiba.run`, once the processing for all rows is complete.
-
-If more than one exception occur in the processing of a given batch, these exceptions will be caught in each thread, then wrapped into a `Concurrent::MultipleErrors` (see [doc](https://ruby-concurrency.github.io/concurrent-ruby/master/Concurrent/MultipleErrors.html)). That exception will be re-raised in the thread calling `Kiba.run`, once the processing for all rows is complete.
-
-:warning: It must be noted that `Concurrent::MultipleErrors` could at some point contain a non-`StandardError` exception (such as `Exception`), depending on what you achieve. If you `rescue Concurrent::MultipleErrors`, it is currently your responsibility to check out each individual error and make sure to re-raise if such an exception is contained (see [Rescue StandardError, Not Exception](https://thoughtbot.com/blog/rescue-standarderror-not-exception)). Future versions of this component may improve that, but in the meantime be careful about that.
+:warning: If you `rescue` `Concurrent::MultipleErrors` in your code, make sure to verify if one of the wrapped errors is not a `StandardError` (e.g. `Exception`). If that's the case, you may want to re-raise it (see [Rescue StandardError, Not Exception](https://thoughtbot.com/blog/rescue-standarderror-not-exception)).
 
 ### Handling timeouts
 
