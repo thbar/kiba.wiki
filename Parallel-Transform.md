@@ -1,5 +1,3 @@
-:warning: This documentation is in draft mode.
-
 Kiba Pro `ParallelTransform` provides an easy way to process a group of rows at the same time using a pool of threads. In its current state, it is intended to accelerate ETL transforms doing IO operations such as HTTP requests, by going multithreaded instead of single threaded.
 
 __Currently tested against__: MRI Ruby 2.4-2.7. Not tested strictly speaking against JRuby and TruffleRuby, yet, but will likely work equally (if it does not, get in touch!).
@@ -81,8 +79,3 @@ That said: **Do not use Ruby's `Timeout`** ([doc](https://ruby-doc.org/stdlib-2.
 Instead, use lower-level timeouts, specific to each library.
 
 You can find a greatly detailed list in the [Ultimate Guide to Ruby Timeouts](https://github.com/ankane/the-ultimate-guide-to-ruby-timeouts).
-
-### Handling process termination
-
-### Working with Sidekiq
-
