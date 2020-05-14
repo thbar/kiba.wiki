@@ -52,10 +52,3 @@ Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba 
 * [[How to install Kiba Pro]]
 * [[Kiba Blueprints|https://github.com/thbar/kiba-blueprints]]
 
-### Upcoming components
-
-Roadmap (in no specific order):
-
-* SQL Bulk (batched) Keys Lookup
-* Parallelized (multithreaded) Transform
-* Amazon S3 Integration (Source & Destination)
