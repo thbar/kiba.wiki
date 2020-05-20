@@ -33,7 +33,7 @@ Read for more info:
 
 ## Kiba Pro
 
-Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba Pro subscription (via https://www.logeek.fr) also supports the continued maintenance & development of Kiba Open-Source.
+Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba Pro subscription (via https://www.kiba-etl.org/kiba-pro) also supports the continued maintenance & development of Kiba Open-Source.
 
 ### Available components
 
@@ -47,7 +47,7 @@ Kiba Pro adds powerful vendor-backed extensions for Kiba ETL. Purchasing a Kiba 
 ### Purchasing, installation, misc
 
 * [[Commercial FAQ]] (license & pricing)
-* [[Purchase|https://www.logeek.fr]]
+* [[Purchase|https://www.kiba-etl.org/kiba-pro]]
 * [[Changelog|https://github.com/thbar/kiba/blob/master/Pro-Changes.md]]
 * [[How to install Kiba Pro]]
 * [[Kiba Blueprints|https://github.com/thbar/kiba-blueprints]]
