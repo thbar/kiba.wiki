@@ -49,10 +49,10 @@ destination Kiba::Pro::Destinations::SQLBulkInsert,
 destination Kiba::Pro::Destinations::SQLBulkInsert,
   # SNIP
   table: 'order_line_items',
-  row_pre_processor: -> (row) { row.only(:line_items }
+  row_pre_processor: -> (row) { row.fetch(:line_items }
 ```
 
-You can import `Hash#except` with `require 'active_support/core_ext/hash/except`.
+Note: `Hash#except` is available via `require 'active_support/core_ext/hash/except'`.
 
 When targeting tables with relationships, you can leverage `before_flush` and `after_initialize` to ensure the parent table will be flushed first, to ensure foreign keys presence is honoured first.
 
