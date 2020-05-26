@@ -39,6 +39,21 @@ Where `xxx` can be:
 - `nil` to indicate that the row should not be inserted
 - an `Array` of rows (e.g.: `[row.fetch(:first_sub_row), row.fetch(:second_sub_row)]`
 
+This feature also allows you to target different databases or tables in a single Kiba pass:
+
+```ruby
+destination Kiba::Pro::Destinations::SQLBulkInsert,
+  # SNIP
+  table: 'orders',
+  row_pre_processor: -> (row) { row.except(:line_items }
+  # SNIP
+destination Kiba::Pro::Destinations::SQLBulkInsert,
+  table: 'order_line_items',
+  row_pre_processor: -> (row) { row.only(:line_items }
+```
+
+When targeting tables with relationships, you can leverage `before_flush` and `after_initialize` to ensure the parent table will be flushed first, to ensure foreign keys presence is honoured first.
+
 ### before_flush and after_initialize options
 
 These callbacks are mostly useful when you write to 2 destinations at once, with foreign key constraints requiring that the first destination is always flushed before the second:
