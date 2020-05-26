@@ -52,6 +52,8 @@ destination Kiba::Pro::Destinations::SQLBulkInsert,
   row_pre_processor: -> (row) { row.only(:line_items }
 ```
 
+You can import `Hash#except` with `require 'active_support/core_ext/hash/except`.
+
 When targeting tables with relationships, you can leverage `before_flush` and `after_initialize` to ensure the parent table will be flushed first, to ensure foreign keys presence is honoured first.
 
 ### before_flush and after_initialize options
