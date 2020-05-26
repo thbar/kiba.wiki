@@ -46,8 +46,8 @@ destination Kiba::Pro::Destinations::SQLBulkInsert,
   # SNIP
   table: 'orders',
   row_pre_processor: -> (row) { row.except(:line_items }
-  # SNIP
 destination Kiba::Pro::Destinations::SQLBulkInsert,
+  # SNIP
   table: 'order_line_items',
   row_pre_processor: -> (row) { row.only(:line_items }
 ```
