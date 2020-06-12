@@ -1,4 +1,7 @@
-A common requirement during ETL work is to search a SQL column for a given (unique) value, find the corresponding row, then get the value of a second column in that same row. This can be very valuable to:
+A common requirement during ETL processing is to search a table column for a given (unique) value, find the corresponding row, then get the value of a second column in that same row. 
+
+This can be very valuable to:
+* Lookup dimension keys using names e.g. find the department named `Sales Department` and get the primary key value e.g `101` 
 * Replace a given business key by the corresponding surrogate key (see [wikipedia page on surrogate keys](https://en.wikipedia.org/wiki/Surrogate_key)) in e.g. a datawarehouse.
 * Help handle relationships conversion (foreign keys) between tables during migrations between databases (e.g. one could keep a `legacy_id` in a new product table, then an invoice line item referring to the `legacy_id` can easily replace that id with the new target id)
 
