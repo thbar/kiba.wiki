@@ -1,4 +1,4 @@
-Kiba is a lightweight Ruby ETL framework ([Extract - Transform - Load](https://en.wikipedia.org/wiki/Extract,_transform,_load)) framework. It makes it easy to write reliable, concise, well-tested & maintainable data-processing code in Ruby. 
+Kiba is a lightweight Ruby ETL ([Extract - Transform - Load](https://en.wikipedia.org/wiki/Extract,_transform,_load)) framework. It makes it easy to write reliable, concise, well-tested & maintainable data-processing code in Ruby. 
 
 Kiba development & maintenance is funded by [LoGeek](http://www.logeek.fr/), a French data-oriented consultancy.
 
