@@ -1,3 +1,7 @@
+⚠️ **The information on this page is now obsolete. Kiba fully supports Ruby 2.7+ since v3.5.0.**
+
+==============
+
 The way keyword arguments are handled by Ruby is changing gradually (in Ruby 2.7+).
 
 As a declarative DSL, Kiba ETL is often used in conjunction with keyword arguments, so this is an important change.
