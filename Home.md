@@ -17,6 +17,7 @@ Read for more info:
 * [[How to extend the Kiba DSL]]
 * [[Can Kiba handle multiple sources and destinations?]]
 * [[Ruby 2.7+ keyword arguments compatibility note]]
+* [Article: how to sort rows with Kiba](https://thibautbarrere.com/2021/05/14/how-to-sort-rows-in-kiba-etl)
 
 ## Kiba Common
 
