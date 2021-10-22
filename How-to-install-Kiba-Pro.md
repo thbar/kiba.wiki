@@ -3,6 +3,10 @@ When you purchase a Kiba Pro subscription, you get a token (not to be shared out
 Once you have this token, update your `Gemfile` as follows:
 
 ```ruby
+source 'https://rubygems.org' do
+  gem 'kiba'
+end
+
 source 'https://dl.cloudsmith.io/basic/logeek/kiba-pro/ruby' do
   gem 'kiba-pro'
 end
